@@ -9,6 +9,6 @@
 		<?php print_unescaped($l->t('You can copy over a set of sample job templates to get you started. The collection of templates is kept in <a href="https://github.com/deic-dk/batch/tree/master/job_templates/" target="_blank">GitHub</a> where it is updated from time to time. Notice that clicking "Get job templates" will update to the newest and overwrite existing scripts.'));?>
 	</p>
 	<p>
-		<?php print_unescaped($l->t('Learn more about ScienceData Batch in the <a href="http://sciencedata.dk/sites/developer/BatchProcessing/" target="_blank">documentation</a>.'));?>
+		<?php print_unescaped($l->t('Learn more about ScienceData Batch in the <a href="http://sciencedata.dk/sites/developer/DataProcessing/" target="_blank">documentation</a>.'));?>
 	</p>
 </div>
